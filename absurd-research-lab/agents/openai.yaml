@@ -1,0 +1,7 @@
+interface:
+  display_name: "荒诞问题研究所"
+  short_description: "随机发现并严肃研究荒诞命题，按 Token 与时间预算调度"
+  default_prompt: "使用 $absurd-research-lab 在 10 万 Token 和 2 小时内随机立项并完成一项荒诞研究。"
+
+policy:
+  allow_implicit_invocation: true
